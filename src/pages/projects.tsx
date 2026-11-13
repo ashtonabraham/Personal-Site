@@ -40,11 +40,11 @@ const projects: Project[] = [
   },
   {
     id: '5',
-    title: 'Project Five',
+    title: 'Hardwood GM',
     description:
-      'An API service that provides real-time data processing and integrates with multiple third-party services.',
-    tags: ['Express', 'Redis', 'Docker', 'AWS'],
-    github: 'https://github.com/ashtonabraham/project-five',
+      'A basketball general manager sim built in Rust and compiled to WebAssembly. A possession-by-possession game engine drives everything: draft scouting, free agency, trades, team finances, and player personalities whose morale shapes development and team chemistry.',
+    tags: ['Rust', 'Leptos', 'WebAssembly'],
+    github: 'https://github.com/ashtonabraham/basketball-gm',
   },
   {
     id: '6',
