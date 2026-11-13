@@ -31,11 +31,12 @@ const projects: Project[] = [
   },
   {
     id: '4',
-    title: 'Project Four',
+    title: 'Chromatic',
     description:
-      'A CLI tool that automates common development tasks and improves workflow efficiency for developers.',
-    tags: ['TypeScript', 'Node.js', 'CLI'],
-    github: 'https://github.com/ashtonabraham/project-four',
+      'Explore 58,000 public-domain artworks from the Art Institute of Chicago by color: drag a color wheel or pair two colors. A custom palette index scores the whole collection in milliseconds, so the museum API is only called for the works on screen.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Art Institute of Chicago API'],
+    github: 'https://github.com/ashtonabraham/chromatic',
+    link: 'https://chromatic-ashton.vercel.app/',
   },
   {
     id: '5',
