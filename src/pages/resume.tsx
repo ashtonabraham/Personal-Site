@@ -58,7 +58,7 @@ export default function Resume() {
                     Bachelor of Science in Computer Science
                   </span>
                 </div>
-                <span className={styles.entryDate}>Expected May 2026</span>
+                <span className={styles.entryDate}>2025 – 2029 (Expected)</span>
               </div>
               <ul className={styles.entryList}>
                 <li>Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering</li>
@@ -68,68 +68,51 @@ export default function Resume() {
           </div>
 
           <div className={styles.section}>
-            <h3 className={styles.sectionTitle}>Experience</h3>
-            
-            <div className={styles.entry}>
-              <div className={styles.entryHeader}>
-                <div>
-                  <span className={styles.entryTitle}>Software Engineering Intern</span>
-                  <span className={styles.entrySubtitle}>Company Name</span>
-                </div>
-                <span className={styles.entryDate}>Summer 2025</span>
-              </div>
-              <ul className={styles.entryList}>
-                <li>Developed and maintained web applications using React and Node.js</li>
-                <li>Collaborated with cross-functional teams to deliver features on schedule</li>
-                <li>Implemented RESTful APIs and optimized database queries</li>
-              </ul>
-            </div>
-
-            <div className={styles.entry}>
-              <div className={styles.entryHeader}>
-                <div>
-                  <span className={styles.entryTitle}>Teaching Assistant</span>
-                  <span className={styles.entrySubtitle}>Fordham University CS Department</span>
-                </div>
-                <span className={styles.entryDate}>Fall 2024 - Present</span>
-              </div>
-              <ul className={styles.entryList}>
-                <li>Assisted students with programming concepts and debugging</li>
-                <li>Held weekly office hours and graded assignments</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className={styles.section}>
             <h3 className={styles.sectionTitle}>Projects</h3>
-            
+
             <div className={styles.entry}>
               <div className={styles.entryHeader}>
                 <div>
-                  <span className={styles.entryTitle}>Project Name</span>
+                  <span className={styles.entryTitle}>Hardwood GM</span>
                   <span className={styles.entrySubtitle}>
-                    React, Node.js, PostgreSQL
+                    Rust, Leptos, WebAssembly
                   </span>
                 </div>
               </div>
               <ul className={styles.entryList}>
-                <li>Built a full-stack web application with user authentication and real-time features</li>
-                <li>Deployed using Docker and AWS services</li>
+                <li>Built a basketball general manager sim in about 9,400 lines of Rust, compiled to WebAssembly to run entirely in the browser</li>
+                <li>Wrote a possession-by-possession game engine that drives the draft, free agency, trades, finances, and player morale</li>
+                <li>Covered the simulation, schedule, and playoff logic with 26 unit tests</li>
               </ul>
             </div>
 
             <div className={styles.entry}>
               <div className={styles.entryHeader}>
                 <div>
-                  <span className={styles.entryTitle}>Another Project</span>
+                  <span className={styles.entryTitle}>Chromatic</span>
                   <span className={styles.entrySubtitle}>
-                    Python, Machine Learning
+                    Next.js, TypeScript, Tailwind CSS
                   </span>
                 </div>
               </div>
               <ul className={styles.entryList}>
-                <li>Implemented a machine learning model for data classification</li>
-                <li>Achieved X% accuracy on test dataset</li>
+                <li>Built a tool for exploring 58,000 public-domain artworks from the Art Institute of Chicago by color</li>
+                <li>Designed a custom palette index that scores the whole collection in milliseconds, so the museum API is only called for works on screen</li>
+              </ul>
+            </div>
+
+            <div className={styles.entry}>
+              <div className={styles.entryHeader}>
+                <div>
+                  <span className={styles.entryTitle}>Wordle in 3</span>
+                  <span className={styles.entrySubtitle}>
+                    JavaScript, Chrome Extension, Rust
+                  </span>
+                </div>
+              </div>
+              <ul className={styles.entryList}>
+                <li>Built a Chrome extension that solves the daily Wordle using only the tile colors on screen</li>
+                <li>Backtested over 800 real puzzles in date order: 3.26 guesses on average, every puzzle solved, 70% in three or fewer</li>
               </ul>
             </div>
           </div>

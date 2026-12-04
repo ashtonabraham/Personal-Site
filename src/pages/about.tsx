@@ -83,7 +83,7 @@ export default function About() {
                 <div className={styles.item}>
                   <span className={styles.itemTitle}>Fordham University</span>
                   <span className={styles.itemDetail}>B.S. Computer Science</span>
-                  <span className={styles.itemMeta}>Expected 2026</span>
+                  <span className={styles.itemMeta}>2025 – Expected 2029</span>
                 </div>
               </div>
 

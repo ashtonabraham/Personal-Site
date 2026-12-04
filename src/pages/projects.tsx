@@ -4,33 +4,15 @@ import styles from '@/styles/pages/Projects.module.scss';
 
 const projects: Project[] = [
   {
-    id: '1',
-    title: 'Crypto Price Tracker',
+    id: 'hardwood-gm',
+    title: 'Hardwood GM',
     description:
-      'A real-time cryptocurrency tracker featuring live prices, candlestick charts, and smart caching that minimizes API calls while keeping data fresh. Supports Bitcoin, Ethereum, and Solana.',
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'CoinGecko API'],
-    github: 'https://github.com/ashtonabraham/crypto-tracker',
-    link: 'https://crypto-tracker-wheat-nu.vercel.app/',
+      'A basketball general manager sim built in Rust and compiled to WebAssembly. A possession-by-possession game engine drives everything: draft scouting, free agency, trades, team finances, and player personalities whose morale shapes development and team chemistry.',
+    tags: ['Rust', 'Leptos', 'WebAssembly'],
+    github: 'https://github.com/ashtonabraham/basketball-gm',
   },
   {
-    id: '2',
-    title: 'Daily Focus',
-    description:
-      'A minimal productivity app to help you get work done. Pick up to 3 tasks, focus with a timer (15/25/45 min), and wrap up your day to build a streak.',
-    tags: ['JavaScript', 'CSS', 'Vite'],
-    github: 'https://github.com/ashtonabraham/productivity-app',
-    link: 'https://productivity-app-pied.vercel.app/',
-  },
-  {
-    id: '3',
-    title: 'Rate My Roommate',
-    description:
-      'A social web app built in Rust where users can create profiles and leave public roommate reviews.',
-    tags: ['Rust', 'Web App', 'Railway'],
-    link: 'https://rate-my-roommate-production.up.railway.app/signup',
-  },
-  {
-    id: '4',
+    id: 'chromatic',
     title: 'Chromatic',
     description:
       'Explore 58,000 public-domain artworks from the Art Institute of Chicago by color: drag a color wheel or pair two colors. A custom palette index scores the whole collection in milliseconds, so the museum API is only called for the works on screen.',
@@ -39,21 +21,47 @@ const projects: Project[] = [
     link: 'https://chromatic-ashton.vercel.app/',
   },
   {
-    id: '5',
-    title: 'Hardwood GM',
+    id: 'wordle-in-3',
+    title: 'Wordle in 3',
     description:
-      'A basketball general manager sim built in Rust and compiled to WebAssembly. A possession-by-possession game engine drives everything: draft scouting, free agency, trades, team finances, and player personalities whose morale shapes development and team chemistry.',
-    tags: ['Rust', 'Leptos', 'WebAssembly'],
-    github: 'https://github.com/ashtonabraham/basketball-gm',
+      'A Chrome extension that plays the daily Wordle using only the tile colors on screen, never the answer. Backtested in date order over the last 800 real puzzles: 3.26 guesses on average, every puzzle solved, and 70% finished in three or fewer.',
+    tags: ['JavaScript', 'Chrome Extension', 'Rust'],
+    github: 'https://github.com/ashtonabraham/Wordle-in-3',
   },
   {
-    id: '6',
-    title: 'Project Six',
+    id: 'connections-solver',
+    title: 'Connections Solver',
     description:
-      'A collaborative note-taking application with real-time sync, markdown support, and team sharing features.',
-    tags: ['React', 'Firebase', 'Markdown', 'WebSocket'],
-    github: 'https://github.com/ashtonabraham/project-six',
-    link: '#',
+      'An AI agent that plays NYT Connections by reasoning about the board with Claude, and rewrites its own playbook of lessons after every game. A dated backtest on puzzles published after the model\'s training cutoff compares it against a no-memory baseline to measure whether the learning actually helps.',
+    tags: ['JavaScript', 'Claude API', 'Zod', 'LLM Agents'],
+    github: 'https://github.com/ashtonabraham/connections-wizard',
+  },
+  {
+    id: 'rate-my-roommate',
+    title: 'Rate My Roommate',
+    description:
+      'A full-stack web app in Rust where users create profiles and leave roommate reviews, with Argon2 password hashing, cookie-based sessions, and a SQLite database accessed through SQLx.',
+    tags: ['Rust', 'Axum', 'SQLx', 'SQLite', 'Railway'],
+    github: 'https://github.com/ashtonabraham/Rate-My-Roommate',
+    link: 'https://rate-my-roommate-production.up.railway.app/signup',
+  },
+  {
+    id: 'crypto-tracker',
+    title: 'Crypto Price Tracker',
+    description:
+      'A real-time cryptocurrency tracker featuring live prices, candlestick charts, and smart caching that minimizes API calls while keeping data fresh. Supports Bitcoin, Ethereum, and Solana.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'CoinGecko API'],
+    github: 'https://github.com/ashtonabraham/crypto-tracker',
+    link: 'https://crypto-tracker-wheat-nu.vercel.app/',
+  },
+  {
+    id: 'daily-focus',
+    title: 'Daily Focus',
+    description:
+      'A minimal productivity app to help you get work done. Pick up to 3 tasks, focus with a timer (15/25/45 min), and wrap up your day to build a streak.',
+    tags: ['JavaScript', 'CSS', 'Vite'],
+    github: 'https://github.com/ashtonabraham/productivity-app',
+    link: 'https://productivity-app-pied.vercel.app/',
   },
 ];
 
