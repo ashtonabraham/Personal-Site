@@ -32,8 +32,8 @@ const projects: Project[] = [
     id: 'connections-solver',
     title: 'Connections Solver',
     description:
-      'An AI agent that plays NYT Connections by reasoning about the board with Claude, and rewrites its own playbook of lessons after every game. A dated backtest on puzzles published after the model\'s training cutoff compares it against a no-memory baseline to measure whether the learning actually helps.',
-    tags: ['JavaScript', 'Claude API', 'Zod', 'LLM Agents'],
+      'An AI agent that plays NYT Connections by reasoning about the board with Claude, and rewrites its own playbook of lessons after every game. A Chrome extension plays the live puzzle on the NYT page, and a dated backtest on puzzles published after the model\'s training cutoff measures whether the learning actually helps.',
+    tags: ['JavaScript', 'Claude API', 'Chrome Extension', 'LLM Agents'],
     github: 'https://github.com/ashtonabraham/connections-wizard',
   },
   {
