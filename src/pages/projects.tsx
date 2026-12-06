@@ -10,6 +10,7 @@ const projects: Project[] = [
       'A basketball general manager sim built in Rust and compiled to WebAssembly. A possession-by-possession game engine drives everything: draft scouting, free agency, trades, team finances, and player personalities whose morale shapes development and team chemistry.',
     tags: ['Rust', 'Leptos', 'WebAssembly'],
     github: 'https://github.com/ashtonabraham/basketball-gm',
+    link: 'https://ashtonabraham.github.io/basketball-gm/',
   },
   {
     id: 'chromatic',
