@@ -27,6 +27,7 @@ const projects: Project[] = [
     description:
       'Imports your Steam wishlist and finds the cheapest price for every game across about 30 stores, ranking free games and all-time lows first. Built to stay cheap on API calls as wishlists grow: prices are fetched 200 games per request, slow-changing data is cached, and a repeat sync of a cached wishlist costs one request.',
     tags: ['Next.js', 'TypeScript', 'SQLite', 'Steam API', 'IsThereAnyDeal API'],
+    link: 'https://deal-sniper-ublf.vercel.app',
     github: 'https://github.com/ashtonabraham/deal-sniper',
   },
   {
