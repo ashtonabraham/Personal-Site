@@ -22,6 +22,14 @@ const projects: Project[] = [
     link: 'https://chromatic-ashton.vercel.app/',
   },
   {
+    id: 'deal-sniper',
+    title: 'Deal Sniper',
+    description:
+      'Imports your Steam wishlist and finds the cheapest price for every game across about 30 stores, ranking free games and all-time lows first. Built to stay cheap on API calls as wishlists grow: prices are fetched 200 games per request, slow-changing data is cached, and a repeat sync of a cached wishlist costs one request.',
+    tags: ['Next.js', 'TypeScript', 'SQLite', 'Steam API', 'IsThereAnyDeal API'],
+    github: 'https://github.com/ashtonabraham/deal-sniper',
+  },
+  {
     id: 'wordle-in-3',
     title: 'Wordle in 3',
     description:
