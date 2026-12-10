@@ -61,7 +61,7 @@ export default function Resume() {
                 <span className={styles.entryDate}>2025 – 2029 (Expected)</span>
               </div>
               <ul className={styles.entryList}>
-                <li>Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering</li>
+                <li>Relevant Coursework: Data Structures, Algorithms, Discrete Structures, Database Systems</li>
                 <li>GPA: 3.X/4.0</li>
               </ul>
             </div>
@@ -89,15 +89,16 @@ export default function Resume() {
             <div className={styles.entry}>
               <div className={styles.entryHeader}>
                 <div>
-                  <span className={styles.entryTitle}>Chromatic</span>
+                  <span className={styles.entryTitle}>Steam Deal Sniper</span>
                   <span className={styles.entrySubtitle}>
-                    Next.js, TypeScript, Tailwind CSS
+                    Next.js, TypeScript, SQLite/Turso, Vercel
                   </span>
                 </div>
               </div>
               <ul className={styles.entryList}>
-                <li>Built a tool for exploring 58,000 public-domain artworks from the Art Institute of Chicago by color</li>
-                <li>Designed a custom palette index that scores the whole collection in milliseconds, so the museum API is only called for works on screen</li>
+                <li>Built and deployed a full-stack app that finds the cheapest price for every game on a Steam wishlist across about 35 stores, with Steam sign-in, local-currency pricing, and daily Discord alerts for all-time lows</li>
+                <li>Kept API usage low as wishlists grow: batched requests (200 games each), a 6-hour price cache, and a single request for a repeat sync</li>
+                <li>Wrote 85 offline tests covering sign-in security, API cost, and alert rules, run in GitHub Actions CI; they caught a race condition that could fail syncs</li>
               </ul>
             </div>
 
@@ -122,7 +123,7 @@ export default function Resume() {
             <div className={styles.skills}>
               <div className={styles.skillGroup}>
                 <span className={styles.skillLabel}>Languages:</span>
-                <span>JavaScript, TypeScript, Python, Java, C++, SQL</span>
+                <span>JavaScript, TypeScript, Rust, Python, Java, C++, SQL</span>
               </div>
               <div className={styles.skillGroup}>
                 <span className={styles.skillLabel}>Frameworks:</span>
@@ -130,7 +131,7 @@ export default function Resume() {
               </div>
               <div className={styles.skillGroup}>
                 <span className={styles.skillLabel}>Tools:</span>
-                <span>Git, Docker, AWS, PostgreSQL, MongoDB</span>
+                <span>Git, Docker, AWS, Vercel, Railway, PostgreSQL, MongoDB, SQLite/Turso</span>
               </div>
             </div>
           </div>

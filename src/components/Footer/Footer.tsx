@@ -22,14 +22,6 @@ export default function Footer() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com/in/ashtonabraham"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.link}
-          >
-            LinkedIn
-          </a>
-          <a
             href="https://mail.google.com/mail/?view=cm&to=ashtonworkmode@gmail.com"
             target="_blank"
             rel="noopener noreferrer"

@@ -132,15 +132,6 @@ export default function Contact() {
                       GitHub
                     </a>
                   </li>
-                  <li>
-                    <a
-                      href="https://linkedin.com/in/ashtonabraham"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      LinkedIn
-                    </a>
-                  </li>
                 </ul>
               </div>
 

@@ -48,14 +48,14 @@ export default function Home() {
           <div className={styles.aboutContent}>
             <p>
               I&apos;m a Computer Science major at Fordham University with a passion
-              for building software that makes a difference. I enjoy working across
-              the full stack, from crafting intuitive user interfaces to designing
-              robust backend systems.
+              for building software that makes a difference. My love for building
+              things comes from drawing: putting my imagination on paper and turning
+              it into something real. Now I do that with code, across the full
+              stack, from intuitive user interfaces to robust backend systems.
             </p>
             <p>
-              When I&apos;m not coding, you can find me exploring new technologies,
-              contributing to open source, or working on personal projects that
-              challenge me to grow as a developer.
+              When I&apos;m not coding, you can find me playing rugby for Fordham
+              or drawing.
             </p>
             <Link href="/about" className={styles.learnMore}>
               Learn more about me →
@@ -72,6 +72,7 @@ export default function Home() {
               <h3>Languages</h3>
               <ul>
                 <li>JavaScript / TypeScript</li>
+                <li>Rust</li>
                 <li>Python</li>
                 <li>Java</li>
                 <li>C++</li>
@@ -91,6 +92,7 @@ export default function Home() {
                 <li>Node.js</li>
                 <li>REST APIs</li>
                 <li>PostgreSQL / MongoDB</li>
+                <li>SQLite / Turso</li>
               </ul>
             </div>
             <div className={styles.skillCategory}>
@@ -99,6 +101,7 @@ export default function Home() {
                 <li>Git / GitHub</li>
                 <li>VS Code</li>
                 <li>Docker</li>
+                <li>Vercel / Railway</li>
                 <li>Linux</li>
               </ul>
             </div>

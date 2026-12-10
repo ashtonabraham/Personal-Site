@@ -27,10 +27,11 @@ export default function About() {
                 <h2>Who I Am</h2>
                 <p>
                   I&apos;m Ashton Abraham, a Computer Science student at Fordham
-                  University. I&apos;m passionate about technology and its potential
-                  to solve real-world problems. My journey in programming started
-                  with curiosity about how things work, and it has evolved into a
-                  deep commitment to creating meaningful software.
+                  University. My love for building things started long before I
+                  wrote any code. It started with drawing: taking what was in my
+                  imagination, putting it on paper, and turning it into something
+                  real. Programming gave me a new way to do the same thing, except
+                  now what I make can move, respond, and be used by other people.
                 </p>
                 <p>
                   I believe in writing clean, maintainable code and building
@@ -61,11 +62,9 @@ export default function About() {
               <div className={styles.section}>
                 <h2>Beyond Code</h2>
                 <p>
-                  When I&apos;m not coding, I enjoy exploring new technologies through
-                  side projects, contributing to open-source software, and staying
-                  up to date with the latest developments in the tech industry.
-                  I also believe in the importance of giving back to the community
-                  and sharing knowledge with others.
+                  When I&apos;m not coding, I&apos;m usually on the pitch: I play
+                  rugby for Fordham. I also love being creative in ways that have
+                  nothing to do with a screen, especially drawing.
                 </p>
               </div>
 
@@ -90,11 +89,11 @@ export default function About() {
               <div className={styles.sidebarSection}>
                 <h3>Interests</h3>
                 <ul className={styles.list}>
+                  <li>UI/UX Design</li>
                   <li>Web Development</li>
                   <li>Machine Learning</li>
                   <li>Open Source</li>
                   <li>System Design</li>
-                  <li>UI/UX Design</li>
                 </ul>
               </div>
 
@@ -108,15 +107,6 @@ export default function About() {
                       rel="noopener noreferrer"
                     >
                       GitHub
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://linkedin.com/in/ashtonabraham"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      LinkedIn
                     </a>
                   </li>
                   <li>

@@ -13,20 +13,11 @@ const projects: Project[] = [
     link: 'https://ashtonabraham.github.io/basketball-gm/',
   },
   {
-    id: 'chromatic',
-    title: 'Chromatic',
-    description:
-      'Explore 58,000 public-domain artworks from the Art Institute of Chicago by color: drag a color wheel or pair two colors. A custom palette index scores the whole collection in milliseconds, so the museum API is only called for the works on screen.',
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Art Institute of Chicago API'],
-    github: 'https://github.com/ashtonabraham/chromatic',
-    link: 'https://chromatic-ashton.vercel.app/',
-  },
-  {
     id: 'steam-deal-sniper',
     title: 'Steam Deal Sniper',
     description:
-      'Imports your Steam wishlist and finds the cheapest price for every game across about 30 stores, ranking free games and all-time lows first. Built to stay cheap on API calls as wishlists grow: prices are fetched 200 games per request, slow-changing data is cached, and a repeat sync of a cached wishlist costs one request.',
-    tags: ['Next.js', 'TypeScript', 'SQLite', 'Steam API', 'IsThereAnyDeal API'],
+      'Sign in with Steam and it finds the cheapest price for every game on your wishlist across about 35 stores, in your own country\'s currency, flags games already in Game Pass, and posts in Discord when one hits its all-time low. Built to stay cheap on API calls as wishlists grow (batched requests, a 6-hour cache, one request for a repeat sync) and covered by 85 offline tests in GitHub Actions CI.',
+    tags: ['Next.js', 'TypeScript', 'Turso (SQLite)', 'Vercel', 'Vitest', 'Steam API'],
     link: 'https://steam-deal-sniper.vercel.app',
     github: 'https://github.com/ashtonabraham/steam-deal-sniper',
   },
@@ -37,6 +28,15 @@ const projects: Project[] = [
       'A Chrome extension that plays the daily Wordle using only the tile colors on screen, never the answer. Backtested in date order over the last 800 real puzzles: 3.26 guesses on average, every puzzle solved, and 70% finished in three or fewer.',
     tags: ['JavaScript', 'Chrome Extension', 'Rust'],
     github: 'https://github.com/ashtonabraham/Wordle-in-3',
+  },
+  {
+    id: 'chromatic',
+    title: 'Chromatic',
+    description:
+      'Explore 58,000 public-domain artworks from the Art Institute of Chicago by color: drag a color wheel or pair two colors. A custom palette index scores the whole collection in milliseconds, so the museum API is only called for the works on screen.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Art Institute of Chicago API'],
+    github: 'https://github.com/ashtonabraham/chromatic',
+    link: 'https://chromatic-ashton.vercel.app/',
   },
   {
     id: 'connections-solver',
