@@ -190,3 +190,103 @@
   color: $color-text-primary;
   margin-right: $space-sm;
 }
+
+// The printed resume, also what public/resume.pdf is made from: one page,
+// black on white, links readable as text.
+@media print {
+  .hero {
+    display: none;
+  }
+
+  .content {
+    padding: 0;
+    max-width: none;
+  }
+
+  .header {
+    margin-bottom: 10pt;
+    padding-bottom: 8pt;
+    border-bottom: 1px solid #999;
+  }
+
+  .name {
+    color: #000;
+    font-size: 22pt;
+    margin-bottom: 4pt;
+  }
+
+  .contact {
+    font-size: 9pt;
+    color: #333;
+    gap: 6pt;
+
+    a {
+      color: #000;
+    }
+  }
+
+  .section {
+    margin-bottom: 12pt;
+  }
+
+  .sectionTitle {
+    color: #000;
+    font-size: 11pt;
+    margin-bottom: 6pt;
+    padding-bottom: 2pt;
+    border-bottom: 1px solid #000;
+  }
+
+  .entry {
+    margin-bottom: 8pt;
+    break-inside: avoid;
+  }
+
+  .entryHeader {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2pt;
+    margin-bottom: 3pt;
+  }
+
+  .entryTitle {
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .entrySubtitle,
+  .entryDate {
+    color: #333;
+    font-size: 9pt;
+  }
+
+  .entryList {
+    gap: 2pt;
+
+    li {
+      color: #111;
+      font-size: 9pt;
+      line-height: 1.45;
+      padding-left: 12pt;
+
+      &::before {
+        color: #555;
+      }
+    }
+  }
+
+  .skills {
+    gap: 3pt;
+  }
+
+  .skillGroup {
+    color: #111;
+    font-size: 9pt;
+    line-height: 1.45;
+  }
+
+  .skillLabel {
+    color: #000;
+  }
+}

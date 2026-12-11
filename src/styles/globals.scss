@@ -132,3 +132,24 @@ input, textarea {
   transform: translateY(0);
   transition: opacity $transition-base, transform $transition-base;
 }
+
+// Printing (and the resume PDF): white paper, no site navigation.
+@media print {
+  @page {
+    size: letter;
+    margin: 0.5in 0.6in;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000;
+  }
+
+  body > div > header,
+  body > div > footer,
+  #__next > div > header,
+  #__next > div > footer {
+    display: none !important;
+  }
+}

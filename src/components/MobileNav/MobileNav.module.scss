@@ -117,3 +117,10 @@
     color: $color-accent;
   }
 }
+
+@media print {
+  .overlay,
+  .nav {
+    display: none;
+  }
+}

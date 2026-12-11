@@ -10,3 +10,13 @@
   flex: 1;
   padding-top: $header-height;
 }
+
+@media print {
+  .layout {
+    min-height: 0;
+  }
+
+  .main {
+    padding-top: 0;
+  }
+}

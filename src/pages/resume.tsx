@@ -45,6 +45,10 @@ export default function Resume() {
               >
                 github.com/ashtonabraham
               </a>
+              <span>•</span>
+              <a href="https://ashtonabraham.site" target="_blank" rel="noopener noreferrer">
+                ashtonabraham.site
+              </a>
             </div>
           </div>
 
@@ -62,7 +66,6 @@ export default function Resume() {
               </div>
               <ul className={styles.entryList}>
                 <li>Relevant Coursework: Data Structures, Algorithms, Discrete Structures, Database Systems</li>
-                <li>GPA: 3.X/4.0</li>
               </ul>
             </div>
           </div>
