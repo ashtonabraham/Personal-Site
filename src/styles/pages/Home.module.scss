@@ -2,8 +2,13 @@
 @use '../mixins' as *;
 
 .hero {
-  min-height: calc(100vh - $header-height);
+  min-height: calc(100vh - $header-height-mobile);
   display: flex;
+
+  @include md {
+    min-height: calc(100vh - $header-height);
+  }
+
   align-items: center;
   position: relative;
   overflow: hidden;

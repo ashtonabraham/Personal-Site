@@ -51,6 +51,8 @@ $space-5xl: 8rem;
 $max-width: 1200px;
 $max-width-narrow: 800px;
 $header-height: 80px;
+// On phones the tabs get their own row under the logo.
+$header-height-mobile: 108px;
 
 // Breakpoints
 $breakpoint-sm: 640px;

@@ -6,19 +6,32 @@
   top: 0;
   left: 0;
   right: 0;
-  height: $header-height;
+  height: $header-height-mobile;
   background: rgba($color-bg, 0.8);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid $color-border;
   z-index: $z-header;
+
+  @include md {
+    height: $header-height;
+  }
 }
 
+// Phones: logo and GitHub on the first row, the tabs on a row of their own.
+// Wider screens: everything on one row.
 .container {
   @include container;
   height: 100%;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  align-content: center;
   justify-content: space-between;
+  row-gap: $space-sm;
+
+  @include md {
+    flex-wrap: nowrap;
+  }
 }
 
 .logo {
@@ -35,23 +48,35 @@
 }
 
 .nav {
-  display: none;
+  order: 3;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
   @include md {
-    display: flex;
-    align-items: center;
+    order: 0;
+    width: auto;
     gap: $space-xl;
   }
 }
 
 .navLink {
   font-family: $font-body;
-  font-size: $font-size-sm;
+  font-size: 0.7rem;
   font-weight: $font-weight-medium;
   color: $color-text-muted;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
+  // A comfortable tap target on phones.
+  padding: $space-sm 0;
   transition: color $transition-fast;
+
+  @include md {
+    font-size: $font-size-sm;
+    letter-spacing: 0.1em;
+    padding: 0;
+  }
 
   &:hover {
     color: $color-text-primary;
@@ -82,21 +107,5 @@
   svg {
     width: 22px;
     height: 22px;
-  }
-}
-
-.menuBtn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: $color-text-muted;
-  transition: color $transition-fast;
-
-  &:hover {
-    color: $color-text-primary;
-  }
-
-  @include md {
-    display: none;
   }
 }
