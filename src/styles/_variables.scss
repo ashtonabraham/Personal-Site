@@ -18,16 +18,17 @@ $color-border-hover: #404040;
 $font-heading: 'Syne', sans-serif;
 $font-body: 'IBM Plex Mono', monospace;
 
-// Font Sizes - Using clamp for fluid typography
-$font-size-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
-$font-size-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
-$font-size-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
-$font-size-lg: clamp(1.125rem, 1rem + 0.6vw, 1.25rem);
-$font-size-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
-$font-size-2xl: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
-$font-size-3xl: clamp(2rem, 1.5rem + 2.5vw, 3rem);
-$font-size-4xl: clamp(2.5rem, 1.8rem + 3.5vw, 4rem);
-$font-size-hero: clamp(3rem, 2rem + 5vw, 6rem);
+// Font Sizes - Using clamp for fluid typography. They grow with --fluid,
+// which is 1vw, except on a phone turned sideways (see globals.scss).
+$font-size-xs: clamp(0.75rem, 0.7rem + 0.25 * var(--fluid), 0.875rem);
+$font-size-sm: clamp(0.875rem, 0.8rem + 0.35 * var(--fluid), 1rem);
+$font-size-base: clamp(1rem, 0.9rem + 0.5 * var(--fluid), 1.125rem);
+$font-size-lg: clamp(1.125rem, 1rem + 0.6 * var(--fluid), 1.25rem);
+$font-size-xl: clamp(1.25rem, 1.1rem + 0.75 * var(--fluid), 1.5rem);
+$font-size-2xl: clamp(1.5rem, 1.2rem + 1.5 * var(--fluid), 2rem);
+$font-size-3xl: clamp(2rem, 1.5rem + 2.5 * var(--fluid), 3rem);
+$font-size-4xl: clamp(2.5rem, 1.8rem + 3.5 * var(--fluid), 4rem);
+$font-size-hero: clamp(3rem, 2rem + 5 * var(--fluid), 6rem);
 
 // Font Weights
 $font-weight-regular: 400;

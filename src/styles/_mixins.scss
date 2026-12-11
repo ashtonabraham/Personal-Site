@@ -13,6 +13,13 @@
   }
 }
 
+// Where the header fits on one row: tablets and up, and phones turned sideways.
+@mixin wide-header {
+  @media (min-width: $breakpoint-md), (orientation: landscape) and (min-width: 560px) {
+    @content;
+  }
+}
+
 @mixin lg {
   @media (min-width: $breakpoint-lg) {
     @content;
@@ -25,18 +32,23 @@
   }
 }
 
+// Side padding that also clears the notch and rounded corners when a phone
+// is in landscape (env() is 0 everywhere else).
+@mixin side-padding($amount) {
+  padding-left: max(#{$amount}, env(safe-area-inset-left));
+  padding-right: max(#{$amount}, env(safe-area-inset-right));
+}
+
 // Container
 @mixin container {
   width: 100%;
   max-width: $max-width;
   margin-left: auto;
   margin-right: auto;
-  padding-left: $space-lg;
-  padding-right: $space-lg;
+  @include side-padding($space-lg);
 
   @include md {
-    padding-left: $space-xl;
-    padding-right: $space-xl;
+    @include side-padding($space-xl);
   }
 }
 
@@ -45,12 +57,10 @@
   max-width: $max-width-narrow;
   margin-left: auto;
   margin-right: auto;
-  padding-left: $space-lg;
-  padding-right: $space-lg;
+  @include side-padding($space-lg);
 
   @include md {
-    padding-left: $space-xl;
-    padding-right: $space-xl;
+    @include side-padding($space-xl);
   }
 }
 

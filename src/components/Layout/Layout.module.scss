@@ -11,7 +11,7 @@
   flex: 1;
   padding-top: $header-height-mobile;
 
-  @include md {
+  @include wide-header {
     padding-top: $header-height;
   }
 }

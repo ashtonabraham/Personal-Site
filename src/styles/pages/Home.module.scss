@@ -5,7 +5,7 @@
   min-height: calc(100vh - $header-height-mobile);
   display: flex;
 
-  @include md {
+  @include wide-header {
     min-height: calc(100vh - $header-height);
   }
 

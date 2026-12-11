@@ -13,8 +13,22 @@
   padding: 0;
 }
 
+:root {
+  // Text grows with screen width...
+  --fluid: 1vw;
+
+  // ...except on a phone turned sideways: there the short side of the screen
+  // (its width when upright) sets the size, so rotating doesn't enlarge text.
+  @media (orientation: landscape) and (max-height: 500px) {
+    --fluid: 1vh;
+  }
+}
+
 html {
   font-size: 16px;
+  // Stop iPhone Safari from enlarging text when the phone is turned sideways.
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
