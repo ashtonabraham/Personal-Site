@@ -132,12 +132,7 @@
   }
 }
 
-// About Section
-.about {
-  padding: $space-5xl 0;
-  border-top: 1px solid $color-border;
-}
-
+// Section titles
 .sectionTitle {
   font-family: $font-heading;
   font-size: $font-size-3xl;
@@ -149,29 +144,6 @@
     content: '//';
     color: $color-accent;
     margin-right: $space-sm;
-  }
-}
-
-.aboutContent {
-  max-width: 600px;
-
-  p {
-    font-size: $font-size-base;
-    color: $color-text-secondary;
-    margin-bottom: $space-lg;
-  }
-}
-
-.learnMore {
-  display: inline-block;
-  font-size: $font-size-sm;
-  color: $color-accent;
-  font-weight: $font-weight-medium;
-  margin-top: $space-md;
-  transition: transform $transition-fast;
-
-  &:hover {
-    transform: translateX(4px);
   }
 }
 

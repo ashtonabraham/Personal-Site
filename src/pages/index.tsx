@@ -42,28 +42,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className={styles.about}>
-        <div className={styles.container}>
-          <h2 className={styles.sectionTitle}>About Me</h2>
-          <div className={styles.aboutContent}>
-            <p>
-              I&apos;m a Computer Science major at Fordham University with a passion
-              for building software that makes a difference. My love for building
-              things comes from drawing: putting my imagination on paper and turning
-              it into something real. Now I do that with code, across the full
-              stack, from intuitive user interfaces to robust backend systems.
-            </p>
-            <p>
-              When I&apos;m not coding, you can find me playing rugby for Fordham
-              or drawing.
-            </p>
-            <Link href="/about" className={styles.learnMore}>
-              Learn more about me →
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section className={styles.skills}>
         <div className={styles.container}>
           <h2 className={styles.sectionTitle}>What I Work With</h2>
